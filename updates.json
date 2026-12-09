@@ -25,6 +25,10 @@
         {
           "version": "1.13",
           "update_link": "https://github.com/elleinelysium/elysian-firefox/releases/download/v1.13/elysian-1.13.xpi"
+        },
+        {
+          "version": "1.14",
+          "update_link": "https://github.com/elleinelysium/elysian-firefox/releases/download/v1.14/elysian-1.14.xpi"
         }
       ]
     }
